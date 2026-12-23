@@ -1,0 +1,11 @@
+{
+  "name": "botarena-duel-arena",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BotArena: a replayable sealed-bid duel arena for autonomous bots",
+  "license": "MIT",
+  "scripts": {
+    "serve": "node serve.ts"
+  }
+}
